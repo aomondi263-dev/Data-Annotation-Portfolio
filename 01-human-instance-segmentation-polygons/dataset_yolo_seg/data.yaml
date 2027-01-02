@@ -1,0 +1,8 @@
+names:
+  0: background
+  1: torso
+  2: sleeve
+  3: hand
+  4: head_and_neck
+path: .
+train: train.txt

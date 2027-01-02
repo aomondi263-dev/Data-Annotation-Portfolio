@@ -1,0 +1,70 @@
+[
+  {
+    "name": "background",
+    "color": "#808080",
+    "type": "polygon",
+    "attributes": []
+  },
+  {
+    "name": "torso",
+    "color": "#2b5b84",
+    "type": "polygon",
+    "attributes": [
+      {
+        "name": "garment_layer",
+        "mutable": false,
+        "input_type": "select",
+        "default_value": "outer_jacket",
+        "values": ["outer_jacket", "inner_sweater"]
+      }
+    ]
+  },
+  {
+    "name": "sleeve",
+    "color": "#4682b4",
+    "type": "polygon",
+    "attributes": [
+      {
+        "name": "side",
+        "mutable": false,
+        "input_type": "radio",
+        "default_value": "left",
+        "values": ["left", "right"]
+      },
+      {
+        "name": "garment_layer",
+        "mutable": false,
+        "input_type": "select",
+        "default_value": "outer_jacket",
+        "values": ["outer_jacket", "inner_sweater"]
+      }
+    ]
+  },
+  {
+    "name": "hand",
+    "color": "#ff9966",
+    "type": "polygon",
+    "attributes": [
+      {
+        "name": "side",
+        "mutable": false,
+        "input_type": "radio",
+        "default_value": "left",
+        "values": ["left", "right"]
+      },
+      {
+        "name": "occluded",
+        "mutable": false,
+        "input_type": "checkbox",
+        "default_value": "false",
+        "values": ["true", "false"]
+      }
+    ]
+  },
+  {
+    "name": "head_and_neck",
+    "color": "#ffcc99",
+    "type": "polygon",
+    "attributes": []
+  }
+]
